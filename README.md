@@ -1,4 +1,4 @@
-# Air Whiteboard (Version 4)
+# Air Whiteboard 
 
 A **touchless, privacy-first virtual whiteboard** controlled with hand gestures in mid-air using only a normal laptop webcam.
 
